@@ -1,0 +1,11 @@
+[
+	{
+		"clearnet": "https://tenor.fsky.io",
+		"tor": "http://tenorxfrvzsgjde6k3f64jen7fqr5mouk7qr7c3tptab5b5ohnwpniyd.onion/",
+		"i2p": "",
+		"yggdrasil": "http://ygg.tenor.fsky.io",
+		"patches": "",
+		"country": "PL",
+		"provider": "OVH"
+	}
+]
