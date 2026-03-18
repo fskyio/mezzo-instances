@@ -7,5 +7,14 @@
 		"patches": "",
 		"country": "PL",
 		"provider": "OVH"
+	},
+	{
+		"clearnet": "https://tenor.nadeko.net",
+		"tor": "",
+		"i2p": "",
+		"yggdrasil": "https://tenor-ygg.nadeko.net",
+		"patches": "",
+		"country": "CL",
+		"provider": "Movistar"
 	}
 ]
