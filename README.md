@@ -1,5 +1,5 @@
 # Mezzo instances
-This is the list of public [Mezzo](https://foundry.fsky.io/fsky/mezzo) instances. You can find the JSON representation of this list in `instances.json`. For the human-readable version, see below.
+This is the list of public [Mezzo](https://gitfield.org/fsky/mezzo) instances. You can find the JSON representation of this list in `instances.json`. For the human-readable version, see below.
 
 ## How do I add my own instance?
 Submit an issue with the URL of your instance, and it will be added to the list. Submitted instances must follow the rules listed below.
