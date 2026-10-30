@@ -16,5 +16,14 @@
 		"patches": "",
 		"country": "CL",
 		"provider": "Movistar"
+	},
+	{
+		"clearnet": "https://mezzo.libre.tw",
+		"tor": "",
+		"i2p": "",
+		"yggdrasil": "",
+		"patches": "",
+		"country": "FR",
+		"provider": "Orange"
 	}
 ]

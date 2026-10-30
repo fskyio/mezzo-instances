@@ -22,6 +22,7 @@ Submit an issue with the URL of your instance, and it will be added to the list.
 |-|-|-|-|
 | [tenor.fsky.io](https://tenor.fsky.io/) | 🇵🇱 PL | OVH | Official instance operated by [FSKY](https://fsky.io/) |
 | [tenor.nadeko.net](https://tenor.nadeko.net/) | 🇨🇱 CL | Movistar | Operated by [nadeko.net](https://nadeko.net/) |
+| [mezzo.libre.tw](https://mezzo.libre.tw/) | 🇫🇷 FR | Orange | Operated by [libre.tw](https://libre.tw/) |
 
 ### Tor
 
