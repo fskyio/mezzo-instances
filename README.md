@@ -20,15 +20,16 @@ Submit an issue with the URL of your instance, and it will be added to the list.
 
 | Name/URL | Country | ISP/hosting provider | Notes |
 |-|-|-|-|
-| [tenor.fsky.io](https://tenor.fsky.io/) | 🇵🇱 PL | OVH | Official instance operated by [FSKY](https://fsky.io/) |
-| [tenor.nadeko.net](https://tenor.nadeko.net/) | 🇨🇱 CL | Movistar | Operated by [nadeko.net](https://nadeko.net/) |
-| [mezzo.libre.tw](https://mezzo.libre.tw/) | 🇫🇷 FR | Orange | Operated by [libre.tw](https://libre.tw/) |
+| [tenor.fsky.io](https://tenor.fsky.io/) | 🇵🇱 PL | OVH | Official instance operated by [FSKY](https://fsky.io/). |
+| [tenor.nadeko.net](https://tenor.nadeko.net/) | 🇨🇱 CL | Movistar | Operated by [nadeko.net](https://nadeko.net/). |
+| [mezzo.libre.tw](https://mezzo.libre.tw/) | 🇫🇷 FR | Orange | Operated by [libre.tw](https://libre.tw/). May have a CAPTCHA. |
+| [mezzo.notbig.business](https://mezzo.notbig.business/) | 🇵🇱 PL | 1CentHost | Operated by [notbig.business](https://notbig.business/). May have a CAPTCHA. |
 
 ### Tor
 
 | Name/URL | Country | ISP/hosting provider | Notes |
 |-|-|-|-|
-| [tenorxfrvzsgjde6k3f64jen7fqr5mouk7qr7c3tptab5b5ohnwpniyd.onion](http://tenorxfrvzsgjde6k3f64jen7fqr5mouk7qr7c3tptab5b5ohnwpniyd.onion/) | 🇵🇱 PL | OVH | Official instance operated by [FSKY](http://fsky42e4xj4o4q7xiyxzodqvd75iwgztywxtbugdmixamrmui5l4vhid.onion/) |
+| [tenorxfrvzsgjde6k3f64jen7fqr5mouk7qr7c3tptab5b5ohnwpniyd.onion](http://tenorxfrvzsgjde6k3f64jen7fqr5mouk7qr7c3tptab5b5ohnwpniyd.onion/) | 🇵🇱 PL | OVH | Official instance operated by [FSKY](http://fsky42e4xj4o4q7xiyxzodqvd75iwgztywxtbugdmixamrmui5l4vhid.onion/). |
 
 ### I2P
 None yet.
@@ -37,5 +38,5 @@ None yet.
 
 | Name/URL | Country | ISP/hosting provider| Notes |
 |-|-|-|-|
-| [ygg.tenor.fsky.io](http://ygg.tenor.fsky.io/) | 🇵🇱 PL | OVH | Official instance operated by [FSKY](http://ygg.fsky.io/) |
-| [tenor-ygg.nadeko.net](https://tenor-ygg.nadeko.net/) | 🇨🇱 CL | Movistar | Operated by [nadeko.net](https://nadeko.net/) |
+| [ygg.tenor.fsky.io](http://ygg.tenor.fsky.io/) | 🇵🇱 PL | OVH | Official instance operated by [FSKY](http://ygg.fsky.io/). |
+| [tenor-ygg.nadeko.net](https://tenor-ygg.nadeko.net/) | 🇨🇱 CL | Movistar | Operated by [nadeko.net](https://nadeko.net/). |

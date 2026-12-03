@@ -25,5 +25,14 @@
 		"patches": "",
 		"country": "FR",
 		"provider": "Orange"
+	},
+	{
+		"clearnet": "https://mezzo.notbig.business",
+		"tor": "",
+		"i2p": "",
+		"yggdrasil": "",
+		"patches": "",
+		"country": "PL",
+		"provider": "1CentHost"
 	}
 ]
