@@ -34,5 +34,14 @@
 		"patches": "",
 		"country": "PL",
 		"provider": "1CentHost"
+	},
+	{
+		"clearnet": "https://gif.nologs.lol",
+		"tor": "http://gif.66hax2dyhoq3wjkz3gcxeesngclsyjuwu3rxnyjrvbdu27gy2hvxpdqd.onion",
+		"i2p": "",
+		"yggdrasil": "",
+		"patches": "",
+		"country": "FI",
+		"provider": "servers.guru"
 	}
 ]
